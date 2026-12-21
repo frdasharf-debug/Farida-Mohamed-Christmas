@@ -564,6 +564,7 @@ window.scrollTo({top:0,behavior:'smooth'});
 
 function unlock(){
 if(document.getElementById('pass').value.trim()==='30/10'){
+document.body.classList.add('unlocked');
 show('message');
 }else{
 document.getElementById('err').textContent='كلمة السر مش صحيحة، جرّب تاني';
