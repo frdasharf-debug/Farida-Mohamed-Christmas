@@ -31,7 +31,8 @@ input{padding:13px 16px;border-radius:18px;border:2px solid #e5c17b;background:#
 .heart{font-size:34px;color:#a51b2b}
 .tree-wrap{width:min(420px,94vw);margin:22px auto 8px}
 .tree-art{width:100%;height:auto;filter:drop-shadow(0 12px 13px #001a12)}
-.tree-stage{position:relative;max-width:400px;margin:auto}
+.#treeSlots{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+#treeSlots button{pointer-events:auto}
 .tree-photo{position:absolute;width:65px;height:65px;border:4px solid #f8e9c8;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px #0008;background:#fff;animation:appear .7s both}
 @keyframes appear{from{transform:scale(.1) rotate(-30deg);opacity:0}to{transform:scale(1);opacity:1}}
 .gift{width:min(300px,78vw);margin:0 auto 20px;filter:drop-shadow(0 9px 8px #0007)}
